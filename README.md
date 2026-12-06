@@ -4,7 +4,7 @@ A reproducible audit of UrbanNest's property-listings data. The sales team repor
 
 > All data is **synthetic**. No real listings, agents or customers are used.
 
-**Status:** Task 1 of 3 complete (sample data + first profile). Cleaning rules (Task 2) and the Streamlit dashboard (Task 3) come next.
+
 
 ## Repo layout
 
