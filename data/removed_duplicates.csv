@@ -1,0 +1,101 @@
+property_id,address,city,price,area,bedrooms,listing_date,agent,source
+UN-01311,"House 182, Street 10, Saddar",Rawalpindi,13910000,1413,2,2026-10-22,Fatima Noor,OLX
+UN-00200,"House 331, Street 9, Satellite Town",Rawalpindi,12200000,1429,2,2026-01-24,Usman Raza,Partner Portal
+UN-01232,,Lahore,8500000,719,1,2026-10-30,Bilal Ahmed,Walk-in
+UN-01357,"HOUSE 245, STREET 20, DHA PHASE 5",Lahore,,1179,2,2026-01-06,Sana Tariq,Zameen
+UN-01107,"House 224, Street 51, G-11",Islamabad,16550000,1197,2,2026-10-19,Zain Abbas,Agency Website
+UN-01111,"House 269, Street 53, F-7",Islamabad,,590,1,2026-11-14,Bilal Ahmed,Zameen
+UN-00119,"House 220, Street 10, Saddar",Rawalpindi,28000000,2601,3,2026-10-25,Mehwish Ali,Zameen
+UN-01510,"House 245, Street 33, Bahria Town",Karachi,,1508,2,2026-11-06,Ayesha Khan,Agency Website
+UN-00156,"House 101, Street 45, Gulberg",Lahore,10100000,686,,2026-08-08,Hira Aslam,Zameen
+UN-00481,"HOUSE 384, STREET 30, SADDAR",Rawalpindi,11930000,1259,2,2026-05-15,Ayesha Khan,OLX
+UN-00683,"House 106, Street 38, G-11",Islamabad,7080000,584,1,2026-09-19,Hira Aslam,Zameen
+UN-00283,"House 62, Street 9, F-7",Islamabad,28080000,1774,3,2026-01-30,Bilal Ahmed,Zameen
+UN-00635,"House 345, Street 46, Bahria Enclave",Islamabad,15750000,1211,3,2026-02-03,Usman Raza,Agency Website
+UN-00157,"House 385, Street 49, Saddar",Rawalpindi,27060000,2697,6,2026-07-29,Fatima Noor,OLX
+UN-01345,"House 271, Street 12, Regi Model Town",Peshawar,7960000,1007,1,2026-04-10,Bilal Ahmed,Zameen
+UN-00725,"House 325, Street 24, G-11",Islamabad,32360000,2247,4,2026-06-18,Usman Raza,OLX
+UN-00665,"House 61, Street 4, Satellite Town",Rawalpindi,5950000,560,2,2026-02-02,Fatima Noor,OLX
+UN-00376,"House 143, Street 32, G-11",Islamabad,22780000,1508,3,2026-04-11,Omar Farooq,Zameen
+UN-00430,"House 321, Street 33, Gulshan-e-Iqbal",Karachi,14280000,1490,2,2026-03-28,Sana Tariq,Zameen
+UN-00139,"House 76, Street 25, Clifton",Karachi,23360000,1871,2,2026-08-21,Hamza Malik,Agency Website
+UN-00532,"House 241, Street 24, Bahria Town",Karachi,6650000,588,1,2026-10-11,Bilal Ahmed,Zameen
+UN-01787,"House 52, Street 17, Gulraiz",Rawalpindi,23120000,2564,4,2026-08-08,Mehwish Ali,OLX
+UN-00006,"House 90, Street 33, University Town",Peshawar,12770000,,2,2026-07-16,Zain Abbas,Zameen
+UN-00995,"House 18, Street 45, University Town",Peshawar,,1880,2,2026-10-28,Sana Tariq,Zameen
+UN-00425,"HOUSE 240, STREET 3, BAHRIA TOWN",Lahore,4920000,496,1,2026-10-03,Hira Aslam,Partner Portal
+UN-01404,"HOUSE 109, STREET 56, BAHRIA TOWN",Rawalpindi,9200000,817,1,2026-10-19,Omar Farooq,Agency Website
+UN-01810,"House 227, Street 22, DHA Phase 2",Islamabad,,1123,1,2026-03-25,Zain Abbas,Agency Website
+UN-00042,"House 351, Street 15, Clifton",Karachi,6830000,603,1,2026-04-06,Bilal Ahmed,Zameen
+UN-00461,"House 371, Street 3, Gulberg",Lahore,20140000,1416,3,2026-08-30,Omar Farooq,OLX
+UN-01750,"House 2, Street 1, Bahria Town",Rawalpindi,15880000,,2,2026-08-20,Ayesha Khan,Walk-in
+UN-01893,"House 20, Street 13, Model Town",Lahore,21210000,1817,2,2026-01-31,Omar Farooq,Agency Website
+UN-00440,"House 277, Street 21, Gulberg",Lahore,25930000,,4,2026-08-22,Ayesha Khan,OLX
+UN-00382,"House 69, Street 43, Hayatabad",Peshawar,8600000,1191,3,2026-02-27,Bilal Ahmed,Zameen
+UN-00830,"HOUSE 5, STREET 17, BAHRIA TOWN",Rawalpindi,6370000,621,1,2026-03-14,Bilal Ahmed,Walk-in
+UN-00062,"House 55, Street 14, Model Town",Lahore,11020000,919,1,2026-11-18,Mehwish Ali,Partner Portal
+UN-00608,"HOUSE 331, STREET 11, G-11",Islamabad,15770000,1131,,2026-08-30,Hira Aslam,Zameen
+UN-00848,"House 248, Street 1, Bahria Town",Lahore,28300000,1765,3,2026-08-21,Hira Aslam,Zameen
+UN-00978,"House 362, Street 44, Bahria Town",Rawalpindi,16850000,1876,4,2026-03-12,Zain Abbas,Agency Website
+UN-01408,"House 163, Street 33, F-7",Islamabad,21920000,1406,3,2026-05-27,Fatima Noor,Zameen
+UN-01776,"House 337, Street 31, DHA Phase 5",Lahore,18430000,1681,2,2026-06-21,Hamza Malik,Agency Website
+UN-01745,"House 91, Street 58, Clifton",Karachi,25050000,2272,3,2026-11-20,Mehwish Ali,OLX
+UN-01349,"House 119, Street 7, Saddar",Rawalpindi,18450000,1992,3,2026-11-10,Usman Raza,OLX
+UN-01425,"HOUSE 173, STREET 3, GULRAIZ",Rawalpindi,10000000,1012,1,2026-06-19,Usman Raza,Partner Portal
+UN-01729,"House 114, Street 21, DHA Phase 2",Islamabad,16210000,1179,3,2026-01-12,Mehwish Ali,Zameen
+UN-00908,"House 323, Street 50, E-11",Islamabad,14580000,953,2,2026-07-31,Ayesha Khan,Zameen
+UN-01798,"HOUSE 181, STREET 18, SATELLITE TOWN",Rawalpindi,18450000,1779,3,2026-12-01,Zain Abbas,Walk-in
+UN-01344,"House 237, Street 39, Gulberg",Lahore,23270000,1922,2,2026-01-31,Usman Raza,Walk-in
+UN-00636,"House 203, Street 26, E-11",Islamabad,23700000,1749,3,2026-08-07,Mehwish Ali,OLX
+UN-01329,"HOUSE 212, STREET 13, CHAKLALA SCHEME 3",Rawalpindi,12670000,1563,2,2026-04-12,Ayesha Khan,Zameen
+UN-00834,"House 122, Street 34, Model Town",Lahore,23560000,,2,2026-04-27,Hamza Malik,Partner Portal
+UN-01167,"House 395, Street 18, Clifton",Karachi,23040000,2382,4,2026-10-16,Mehwish Ali,Zameen
+UN-00972,"House 7, Street 29, DHA Phase 2",Islamabad,42730000,2777,4,2026-11-17,Sana Tariq,Agency Website
+UN-00825,"House 203, Street 45, Gulshan-e-Iqbal",Karachi,15870000,1487,3,2026-04-18,Hira Aslam,Zameen
+UN-00537,"House 44, Street 46, Model Town",Lahore,22000000,1665,1,2026-07-08,Omar Farooq,Zameen
+UN-00851,"HOUSE 72, STREET 12, DHA PHASE 2",Islamabad,,1120,2,2026-11-01,Omar Farooq,Zameen
+UN-00191,"House 287, Street 18, Cantt",Peshawar,6300000,775,1,2026-04-25,Hamza Malik,Zameen
+UN-00607,"House 276, Street 58, DHA Phase 6",Karachi,7800000,671,1,2026-08-19,Omar Farooq,Zameen
+UN-00948,"HOUSE 175, STREET 1, BAHRIA TOWN",Karachi,21280000,1796,1,2026-10-15,Mehwish Ali,OLX
+UN-01536,"House 226, Street 21, Bahria Town",Lahore,8410000,748,1,2026-04-08,Mehwish Ali,Agency Website
+UN-01189,"HOUSE 27, STREET 29, BAHRIA ENCLAVE",Islamabad,,971,1,2026-05-05,Usman Raza,Zameen
+UN-01663,"House 376, Street 22, DHA Phase 6",Karachi,12700000,1180,2,2026-05-30,Zain Abbas,Agency Website
+UN-01853,"House 137, Street 48, Model Town",Lahore,17190000,1585,3,2026-03-24,Hira Aslam,Zameen
+UN-01301,"House 390, Street 33, E-11",Islamabad,12340000,844,1,2026-01-25,Hira Aslam,Agency Website
+UN-01251,"House 130, Street 16, Bahria Enclave",Islamabad,19570000,1237,1,2026-07-04,Zain Abbas,Agency Website
+UN-00663,"House 342, Street 43, E-11",Islamabad,31400000,2313,4,2026-09-27,Zain Abbas,Walk-in
+UN-00155,"House 176, Street 37, DHA Phase 2",Islamabad,20460000,1606,1,2026-08-28,Omar Farooq,Zameen
+UN-01321,"HOUSE 303, STREET 27, DHA PHASE 5",Lahore,5110000,549,1,2026-06-25,Usman Raza,Zameen
+UN-01705,"House 211, Street 34, Bahria Town",Lahore,10840000,836,2,2026-04-18,,Zameen
+UN-00173,"House 200, Street 29, Satellite Town",Rawalpindi,4950000,400,1,2026-07-15,Sana Tariq,OLX
+UN-01328,"House 382, Street 42, Bahria Town",Lahore,9990000,880,1,2026-03-05,Usman Raza,Partner Portal
+UN-00385,"House 349, Street 15, Bahria Town",Rawalpindi,10950000,1057,2,2026-01-18,Omar Farooq,Zameen
+UN-01637,"House 20, Street 14, Saddar",Rawalpindi,6700000,788,1,2026-05-28,Sana Tariq,Zameen
+UN-01534,"House 213, Street 11, Gulshan-e-Iqbal",Karachi,5920000,604,2,2026-10-18,Sana Tariq,OLX
+UN-01137,"House 159, Street 36, Chaklala Scheme 3",Rawalpindi,22870000,2521,3,2026-04-12,Bilal Ahmed,OLX
+UN-01257,"House 169, Street 4, DHA Phase 6",Karachi,21400000,2094,2,2026-05-21,Hira Aslam,OLX
+UN-01480,"House 133, Street 39, Gulberg",Lahore,14290000,1243,1,,Mehwish Ali,Zameen
+UN-00897,"House 249, Street 42, Gulraiz",Rawalpindi,8390000,1015,2,2026-11-29,Zain Abbas,Partner Portal
+UN-01649,"House 235, Street 49, Gulbahar",Peshawar,5240000,709,1,2026-11-07,Hira Aslam,Zameen
+UN-00893,"House 300, Street 52, G-11",Islamabad,17110000,981,1,2026-05-21,Mehwish Ali,OLX
+UN-01644,"House 212, Street 11, Bahria Enclave",Islamabad,15930000,1092,1,2026-05-21,,OLX
+UN-01267,"House 246, Street 59, E-11",Islamabad,,1317,3,2026-03-16,Usman Raza,OLX
+UN-00398,"House 74, Street 5, Chaklala Scheme 3",Rawalpindi,13360000,,3,2026-05-03,Usman Raza,Agency Website
+UN-00805,"House 368, Street 6, G-11",Islamabad,23850000,1484,1,2026-08-05,Sana Tariq,Zameen
+UN-01752,"House 258, Street 21, G-11",Islamabad,,577,1,2026-03-02,Zain Abbas,Zameen
+UN-01072,"House 326, Street 15, Bahria Town",Lahore,23630000,,2,2026-11-09,Bilal Ahmed,Agency Website
+UN-01837,"House 103, Street 26, Bahria Enclave",Islamabad,16490000,1166,2,2026-05-09,Hira Aslam,Zameen
+UN-01065,"House 51, Street 11, Chaklala Scheme 3",Rawalpindi,17260000,1827,2,2026-08-12,Mehwish Ali,Partner Portal
+UN-00380,"House 292, Street 42, Clifton",Karachi,8500000,800,1,2026-01-24,Mehwish Ali,Zameen
+UN-01726,"House 101, Street 36, F-7",Islamabad,23290000,1620,3,2026-05-22,Hira Aslam,Agency Website
+UN-01596,"HOUSE 70, STREET 44, BAHRIA TOWN",Lahore,6300000,595,1,2026-03-03,Usman Raza,OLX
+UN-01887,"House 344, Street 38, Bahria Enclave",Islamabad,11910000,862,1,2026-05-17,Omar Farooq,OLX
+UN-00996,"House 277, Street 35, Satellite Town",Rawalpindi,11790000,1130,2,,,OLX
+UN-01580,"House 48, Street 14, Gulshan-e-Iqbal",Karachi,7840000,682,2,2026-03-08,Zain Abbas,OLX
+UN-01786,"HOUSE 293, STREET 26, CLIFTON",Karachi,5940000,602,1,2026-06-11,Fatima Noor,OLX
+UN-00092,"House 7, Street 4, Bahria Town",Lahore,8110000,864,1,2026-07-02,Bilal Ahmed,Agency Website
+UN-00898,"House 127, Street 32, E-11",Islamabad,8220000,585,1,2026-10-15,Hamza Malik,Agency Website
+UN-01298,"House 360, Street 19, E-11",Islamabad,23630000,1463,3,2026-05-28,Bilal Ahmed,OLX
+UN-01393,"House 249, Street 36, DHA Phase 2",Islamabad,10400000,660,1,2026-03-05,Bilal Ahmed,OLX
+UN-00131,"House 310, Street 32, Bahria Enclave",Islamabad,18700000,1064,2,2026-04-10,Hira Aslam,OLX
+UN-01295,"House 254, Street 27, Satellite Town",Rawalpindi,,1350,3,2026-01-28,Usman Raza,Zameen
