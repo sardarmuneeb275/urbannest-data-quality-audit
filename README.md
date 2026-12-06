@@ -18,7 +18,10 @@ urbannest-data-quality-audit/
 ├── reports/
 │   └── profile.md                   manager-friendly profile of the raw data
 ├── scripts/
-│   └── generate_data.py             creates the dataset (fixed seed)
+│   ├── generate_data.py             creates the dataset (fixed seed)
+│   └── check_reproducibility.py     runs the generator twice and compares checksums
+├── LICENSE
+├── SUBMISSION_NOTE.md
 ├── requirements.txt
 └── README.md
 ```
@@ -33,7 +36,10 @@ pip install -r requirements.txt
 # 2. generate the dataset (same output every time)
 python scripts/generate_data.py
 
-# 3. profile it
+# 3. (optional) prove reproducibility
+python scripts/check_reproducibility.py
+
+# 4. profile it
 jupyter notebook notebooks/01_profiling.ipynb          # Run All
 ```
 
