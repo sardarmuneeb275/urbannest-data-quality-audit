@@ -3,6 +3,8 @@
 A reproducible audit of UrbanNest's property-listings data. The sales team reported duplicate listings, blank or badly formatted prices, and area figures that do not match. This repo measures how bad the problems are, so they can be fixed and tracked.
 
 > All data is **synthetic**. No real listings, agents or customers are used.
+> **Status:** Task 1 (sample data + profile) and Task 2 (cleaning rules + before/after report) are complete. The Streamlit dashboard (Task 3) comes next.
+
 
 
 
