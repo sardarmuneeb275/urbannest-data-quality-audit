@@ -1,0 +1,22 @@
+{
+  "price_outliers_injected": 25,
+  "price_text_formats_injected": 220,
+  "price_missing_injected": 120,
+  "area_text_units_injected": 90,
+  "area_impossible_injected": 12,
+  "area_missing_injected": 60,
+  "bedrooms_missing_injected": 40,
+  "bedrooms_implausible_injected": 12,
+  "date_non_iso_formats_injected": 400,
+  "date_future_injected": 20,
+  "date_missing_injected": 25,
+  "agent_inconsistent_injected": 150,
+  "agent_missing_injected": 30,
+  "source_variants_injected": 180,
+  "address_missing_injected": 15,
+  "duplicate_exact_rows_injected": 60,
+  "duplicate_near_rows_injected": 40,
+  "seed": 42,
+  "total_rows": 2000,
+  "note": "Counts are injected events. Overlaps (e.g. a missing price that was also a text format) mean observed counts can differ slightly."
+}
