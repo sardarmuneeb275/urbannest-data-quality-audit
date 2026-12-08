@@ -9,8 +9,8 @@ I built a four-tab Streamlit dashboard (Summary, Missing values, Duplicates, Fla
 - Flags and a CSV download turn the dashboard into a to-do list for the agents, since cleaning cannot fill in missing prices.
 
 **Links**
-- Live dashboard: (paste your Streamlit link)
-- Demo recording: (paste your video link)
+- Live dashboard: (https://urbannest-data-quality-audit-z3lwdanqxwf7ba2axex2jy.streamlit.app/)
+- Demo recording: (https://drive.google.com/file/d/15xWp-jvcySqdXapv5oJu3KI2AEAfWSGS/view?usp=sharing)
 
 **What was hard / left out**
 Deployment depends on a GitHub and Streamlit account, so the link is added after publishing. Thresholds in the monitoring checklist are starting values to agree with UrbanNest.
