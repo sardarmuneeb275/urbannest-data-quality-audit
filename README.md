@@ -6,8 +6,8 @@ A reproducible audit of UrbanNest's property-listings data. The sales team repor
 
 | | |
 |---|---|
-| **Live dashboard** | _Add your Streamlit link here after deploying (steps in [docs/DEPLOY.md](docs/DEPLOY.md))_ |
-| **Demo recording (3 min)** | _Add your Loom/YouTube link here (script in [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md))_ |
+| **Live dashboard** | https://urbannest-data-quality-audit-z3lwdanqxwf7ba2axex2jy.streamlit.app/(docs/DEPLOY.md))_ |
+| **Demo recording (3 min)** | https://drive.google.com/file/d/15xWp-jvcySqdXapv5oJu3KI2AEAfWSGS/view?usp=sharing(docs/DEMO_SCRIPT.md))_ |
 | **Status** | Task 1 sample data and profile: done. Task 2 cleaning and before/after report: done. Task 3 dashboard and handover: done |
 
 ## Result at a glance
