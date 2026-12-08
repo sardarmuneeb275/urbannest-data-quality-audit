@@ -1,0 +1,2 @@
+# Only needed to open the notebooks (kept out of requirements.txt so the deployed dashboard stays light)
+jupyter
