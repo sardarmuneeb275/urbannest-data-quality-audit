@@ -1,6 +1,6 @@
 # UrbanNest Realty Data Quality Audit and Trust Dashboard: Full Project Documentation
 
-Prepared for Muhammad Muneeb ul Hassan | Ezitech Software House | Data Science internship | 04 to 10 December 2026
+Prepared for Muhammad Muneeb ul Hassan |  Data Science internship | 04 to 10 December 2026
 
 ## 1. Project at a glance
 
